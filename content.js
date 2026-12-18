@@ -16,7 +16,7 @@ function observeSubmitButton() {
   }
 
   document.addEventListener("keydown", async (event) => {
-    if (event.ctrlKey && event.key === "Enter") {
+    if ((event.ctrlKey || event.metaKey) && event.key === "Enter") {
       console.log("🚀 Ctrl + Enter detected!");
       await triggerWorkflow();
     }
